@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-11-30 17:52 UTC",
+  "last_updated": "2026-12-02 00:46 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "69lmLakvDdE",
+      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "channel": "Lex Fridman",
+      "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "thumbnail": "https://i.ytimg.com/vi/69lmLakvDdE/mqdefault.jpg",
+      "published": "2026-12-01",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "_u8VsoGyn_U",
+      "title": "CoreWeave Forge Gives Every Team One AI loop",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=_u8VsoGyn_U",
+      "thumbnail": "https://i.ytimg.com/vi/_u8VsoGyn_U/mqdefault.jpg",
+      "published": "2026-12-01",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "CoreWeave Forge Gives Every Team One AI loop",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "wo-LabliZ7w",
+      "title": "How Inference Gets Fast Out of the Box",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=wo-LabliZ7w",
+      "thumbnail": "https://i.ytimg.com/vi/wo-LabliZ7w/mqdefault.jpg",
+      "published": "2026-12-01",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "How Inference Gets Fast Out of the Box",
+      "topics": [
+        "Inference"
+      ]
+    },
     {
       "video_id": "u6UYsl-KEoc",
       "title": "DeepMind’s New AI Just Changed The AI Race",
@@ -412,37 +457,6 @@
       ]
     },
     {
-      "video_id": "187QjWfps8s",
-      "title": "CoreWeave AI Training:  Built for Training at Scale with Confidence",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=187QjWfps8s",
-      "thumbnail": "https://i.ytimg.com/vi/187QjWfps8s/mqdefault.jpg",
-      "published": "2026-11-06",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "CoreWeave AI Training:  Built for Training at Scale with Confidence",
-      "topics": [
-        "Fine-tuning"
-      ]
-    },
-    {
-      "video_id": "fRxCjVCC5MA",
-      "title": "CoreWeave ARIA: AI Research and Iteration Agent for Continuous Improvement",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=fRxCjVCC5MA",
-      "thumbnail": "https://i.ytimg.com/vi/fRxCjVCC5MA/mqdefault.jpg",
-      "published": "2026-11-06",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "CoreWeave ARIA: AI Research and Iteration Agent for Continuous Improvement",
-      "topics": [
-        "RAG",
-        "Agents"
-      ]
-    },
-    {
       "video_id": "0Kw6_DTZPrY",
       "title": "‘We may release models we can’t control’: Amodei, Altman … and Gemini Carbon",
       "channel": "AI Explained",
@@ -841,21 +855,6 @@
       ]
     },
     {
-      "video_id": "SHlrUAkkWI0",
-      "title": "Lex trains w/ Khabib Nurmagomedov | Exclusive Footage at UFC PI",
-      "channel": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=SHlrUAkkWI0",
-      "thumbnail": "https://i.ytimg.com/vi/SHlrUAkkWI0/mqdefault.jpg",
-      "published": "2026-03-03",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "yt-dlp",
-      "summary": "All right, we're training with Khabib today. One of the greatest fighters of all time, a great human being. It's honestly unbelievable that I have the honor to be able to train with these guys today. ",
-      "topics": [
-        "Fine-tuning"
-      ]
-    },
-    {
       "video_id": "taCVT5vDAk0",
       "title": "TiDAR: Think in Diffusion, Talk in Autoregression (Paper Analysis)",
       "channel": "Yannic Kilcher",
@@ -1000,9 +999,13 @@
       "published": "2025-01-26",
       "views": "N/A",
       "transcript": null,
-      "transcript_source": "none",
-      "summary": "[GRPO Explained] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
+      "transcript_source": "yt-dlp",
+      "summary": "Hello there. Today we're looking at DeepSeekMath, pushing the limits of mathematical reasoning in open language models. Now, this paper is a bit older. Um, it's from, as you can see over here, from th",
       "topics": [
+        "Fine-tuning",
+        "Benchmarks",
+        "Multimodal",
+        "Architecture",
         "Reasoning"
       ]
     },
