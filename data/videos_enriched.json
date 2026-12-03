@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-02 00:46 UTC",
+  "last_updated": "2026-12-03 05:58 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "DnT7onptD2Y",
+      "title": "Riding with Wayve’s AI Driver through London | Wayve x CoreWeave",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=DnT7onptD2Y",
+      "thumbnail": "https://i.ytimg.com/vi/DnT7onptD2Y/mqdefault.jpg",
+      "published": "2026-12-02",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Riding with Wayve’s AI Driver through London | Wayve x CoreWeave",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "5JVbX78Ee0U",
+      "title": "Why Every Model Is Trained Twice",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=5JVbX78Ee0U",
+      "thumbnail": "https://i.ytimg.com/vi/5JVbX78Ee0U/mqdefault.jpg",
+      "published": "2026-12-02",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why Every Model Is Trained Twice",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "aCxakOUS7vw",
+      "title": "Grading AI Is Harder Than It Looks",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=aCxakOUS7vw",
+      "thumbnail": "https://i.ytimg.com/vi/aCxakOUS7vw/mqdefault.jpg",
+      "published": "2026-12-02",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Grading AI Is Harder Than It Looks",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "qDpU-JsDfz4",
+      "title": "DeepMind Just Showed Us What AI Was Made For",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "thumbnail": "https://i.ytimg.com/vi/qDpU-JsDfz4/mqdefault.jpg",
+      "published": "2026-12-02",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "DeepMind Just Showed Us What AI Was Made For",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "69lmLakvDdE",
       "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
@@ -318,21 +378,6 @@
       ]
     },
     {
-      "video_id": "ulnkfr6E5z4",
-      "title": "The Quiet $1B+ Company Shaping AI’s Behavior | Nick Heiner, Surge AI",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=ulnkfr6E5z4",
-      "thumbnail": "https://i.ytimg.com/vi/ulnkfr6E5z4/mqdefault.jpg",
-      "published": "2026-11-17",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "The Quiet $1B+ Company Shaping AI’s Behavior | Nick Heiner, Surge AI",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "gl2U4fGTr6g",
       "title": "OpenAI's New Breakthrough Is... Utter Chaos",
       "channel": "Two Minute Papers",
@@ -343,21 +388,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "OpenAI's New Breakthrough Is... Utter Chaos",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "8av-P18HH4w",
-      "title": "CoreWeave ARENA: AI Founders Who Chose the Hardest Problems",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=8av-P18HH4w",
-      "thumbnail": "https://i.ytimg.com/vi/8av-P18HH4w/mqdefault.jpg",
-      "published": "2026-11-16",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "CoreWeave ARENA: AI Founders Who Chose the Hardest Problems",
       "topics": [
         "General LLM"
       ]
@@ -538,7 +568,7 @@
     },
     {
       "video_id": "FGCP2F_7rQk",
-      "title": "Taiwan: The Most Epic Night Market Experience w/ Jensen Huang | Lex Fridman",
+      "title": "Taiwan Night Markets & Computex w/ Jensen Huang | Lex Fridman",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "thumbnail": "https://i.ytimg.com/vi/FGCP2F_7rQk/mqdefault.jpg",
@@ -546,7 +576,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Taiwan: The Most Epic Night Market Experience w/ Jensen Huang | Lex Fridman",
+      "summary": "Taiwan Night Markets & Computex w/ Jensen Huang | Lex Fridman",
       "topics": [
         "General LLM"
       ]
@@ -577,21 +607,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "AI Labs Warn Race Makes Breach ‘Inevitable’",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "4fLVq6HJsKc",
-      "title": "DeepSeek Solved AI’s Memory Problem",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=4fLVq6HJsKc",
-      "thumbnail": "https://i.ytimg.com/vi/4fLVq6HJsKc/mqdefault.jpg",
-      "published": "2026-10-11",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "DeepSeek Solved AI’s Memory Problem",
       "topics": [
         "General LLM"
       ]
