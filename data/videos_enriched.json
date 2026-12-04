@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-03 05:58 UTC",
+  "last_updated": "2026-12-04 06:38 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "y2EvvJmCUcg",
+      "title": "CoreWeave CEO Mike Intrator on AI Demand (Semafor 2026)",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=y2EvvJmCUcg",
+      "thumbnail": "https://i.ytimg.com/vi/y2EvvJmCUcg/mqdefault.jpg",
+      "published": "2026-12-03",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "CoreWeave CEO Mike Intrator on AI Demand (Semafor 2026)",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "r6OfQD3zOm8",
+      "title": "Running AI is the Easy Part",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=r6OfQD3zOm8",
+      "thumbnail": "https://i.ytimg.com/vi/r6OfQD3zOm8/mqdefault.jpg",
+      "published": "2026-12-03",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Running AI is the Easy Part",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "rQktQuQajV0",
+      "title": "Claude’s New Discovery Is Not What You Think",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "thumbnail": "https://i.ytimg.com/vi/rQktQuQajV0/mqdefault.jpg",
+      "published": "2026-12-03",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Claude’s New Discovery Is Not What You Think",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "DnT7onptD2Y",
       "title": "Riding with Wayve’s AI Driver through London | Wayve x CoreWeave",
@@ -64,7 +109,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "thumbnail": "https://i.ytimg.com/vi/69lmLakvDdE/mqdefault.jpg",
@@ -72,7 +117,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "summary": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
       "topics": [
         "General LLM"
       ]
@@ -348,21 +393,6 @@
       ]
     },
     {
-      "video_id": "HTUVov9UY10",
-      "title": "I Built My Own F1 Race Engineer With Local AI (Vegas Grand Prix)",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=HTUVov9UY10",
-      "thumbnail": "https://i.ytimg.com/vi/HTUVov9UY10/mqdefault.jpg",
-      "published": "2026-11-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "I Built My Own F1 Race Engineer With Local AI (Vegas Grand Prix)",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "Cy7Wz6Z4TWU",
       "title": "DeepMind Just Released The Best Thing AI Ever Did",
       "channel": "Two Minute Papers",
@@ -568,7 +598,7 @@
     },
     {
       "video_id": "FGCP2F_7rQk",
-      "title": "Taiwan Night Markets & Computex w/ Jensen Huang | Lex Fridman",
+      "title": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "thumbnail": "https://i.ytimg.com/vi/FGCP2F_7rQk/mqdefault.jpg",
@@ -576,22 +606,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Taiwan Night Markets & Computex w/ Jensen Huang | Lex Fridman",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "z_sXLlLVUls",
-      "title": "OpenAI’s New AI Is Doing Things We Barely Understand",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=z_sXLlLVUls",
-      "thumbnail": "https://i.ytimg.com/vi/z_sXLlLVUls/mqdefault.jpg",
-      "published": "2026-10-13",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "OpenAI’s New AI Is Doing Things We Barely Understand",
+      "summary": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
       "topics": [
         "General LLM"
       ]
