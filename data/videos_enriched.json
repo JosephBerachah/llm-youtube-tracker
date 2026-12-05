@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-04 06:38 UTC",
+  "last_updated": "2026-12-05 14:58 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "NImDGmfDSJQ",
+      "title": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=NImDGmfDSJQ",
+      "thumbnail": "https://i.ytimg.com/vi/NImDGmfDSJQ/mqdefault.jpg",
+      "published": "2026-12-05",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "_UAuT0lICmg",
+      "title": "Why Firing Linguists Made AI Smarter | Paul Lessard",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=_UAuT0lICmg",
+      "thumbnail": "https://i.ytimg.com/vi/_UAuT0lICmg/mqdefault.jpg",
+      "published": "2026-12-05",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why Firing Linguists Made AI Smarter | Paul Lessard",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "RDgVafTlQAk",
+      "title": "We're Paying AI Labs to Own Our Math | Paul Lessard",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=RDgVafTlQAk",
+      "thumbnail": "https://i.ytimg.com/vi/RDgVafTlQAk/mqdefault.jpg",
+      "published": "2026-12-05",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "We're Paying AI Labs to Own Our Math | Paul Lessard",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "y2EvvJmCUcg",
       "title": "CoreWeave CEO Mike Intrator on AI Demand (Semafor 2026)",
@@ -598,7 +643,7 @@
     },
     {
       "video_id": "FGCP2F_7rQk",
-      "title": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
+      "title": "Taiwan's AI Revolution w/ Jensen Huang | Lex Fridman",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "thumbnail": "https://i.ytimg.com/vi/FGCP2F_7rQk/mqdefault.jpg",
@@ -606,7 +651,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
+      "summary": "Taiwan's AI Revolution w/ Jensen Huang | Lex Fridman",
       "topics": [
         "General LLM"
       ]
