@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 14:58 UTC",
+  "last_updated": "2026-12-06 14:57 UTC",
   "model": "gpt-4o-mini",
   "videos": [
     {
@@ -643,7 +643,7 @@
     },
     {
       "video_id": "FGCP2F_7rQk",
-      "title": "Taiwan's AI Revolution w/ Jensen Huang | Lex Fridman",
+      "title": "Taiwan Night Market Experience w/ Jensen Huang | Lex Fridman",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "thumbnail": "https://i.ytimg.com/vi/FGCP2F_7rQk/mqdefault.jpg",
@@ -651,7 +651,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Taiwan's AI Revolution w/ Jensen Huang | Lex Fridman",
+      "summary": "Taiwan Night Market Experience w/ Jensen Huang | Lex Fridman",
       "topics": [
         "General LLM"
       ]
