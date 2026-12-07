@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-06 14:57 UTC",
+  "last_updated": "2026-12-07 17:58 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "S402tNrNeg4",
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "channel": "AI Explained",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "thumbnail": "https://i.ytimg.com/vi/S402tNrNeg4/mqdefault.jpg",
+      "published": "2026-12-07",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "k22vOVX8fBE",
+      "title": "Turing Saw Both Roads to AI — Math Is Ground Zero | Jeremy Avigad #Shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=k22vOVX8fBE",
+      "thumbnail": "https://i.ytimg.com/vi/k22vOVX8fBE/mqdefault.jpg",
+      "published": "2026-12-07",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Turing Saw Both Roads to AI — Math Is Ground Zero | Jeremy Avigad #Shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "wn4Sy7CUe7s",
+      "title": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=wn4Sy7CUe7s",
+      "thumbnail": "https://i.ytimg.com/vi/wn4Sy7CUe7s/mqdefault.jpg",
+      "published": "2026-12-07",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "X5QR8Njnd04",
+      "title": "Meta’s AI Ecosystem: How Partnerships Progress at the Bleeding Edge of AI",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=X5QR8Njnd04",
+      "thumbnail": "https://i.ytimg.com/vi/X5QR8Njnd04/mqdefault.jpg",
+      "published": "2026-12-07",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Meta’s AI Ecosystem: How Partnerships Progress at the Bleeding Edge of AI",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "NImDGmfDSJQ",
       "title": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
@@ -154,7 +214,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "thumbnail": "https://i.ytimg.com/vi/69lmLakvDdE/mqdefault.jpg",
@@ -162,7 +222,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Danger of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "summary": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "topics": [
         "General LLM"
       ]
@@ -393,21 +453,6 @@
       ]
     },
     {
-      "video_id": "io7qhEjJoik",
-      "title": "What a Squirrel Does That LLMs Don't (Michael Tomasello)",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=io7qhEjJoik",
-      "thumbnail": "https://i.ytimg.com/vi/io7qhEjJoik/mqdefault.jpg",
-      "published": "2026-11-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "What a Squirrel Does That LLMs Don't (Michael Tomasello)",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "112Bv0O1n3k",
       "title": "CoreWeave Forge | Your AI Loop, Connected",
       "channel": "Weights & Biases",
@@ -418,21 +463,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "CoreWeave Forge | Your AI Loop, Connected",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "5DowGQwqSoY",
-      "title": "Fully Connected 2026 East Coast: Launches, Roadmap, and Scaling AI Infrastructure",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=5DowGQwqSoY",
-      "thumbnail": "https://i.ytimg.com/vi/5DowGQwqSoY/mqdefault.jpg",
-      "published": "2026-11-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Fully Connected 2026 East Coast: Launches, Roadmap, and Scaling AI Infrastructure",
       "topics": [
         "General LLM"
       ]
@@ -643,7 +673,7 @@
     },
     {
       "video_id": "FGCP2F_7rQk",
-      "title": "Taiwan Night Market Experience w/ Jensen Huang | Lex Fridman",
+      "title": "Taiwan: Street Food with the CEO of a $5 Trillion Company | Jensen Huang and Lex Fridman",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "thumbnail": "https://i.ytimg.com/vi/FGCP2F_7rQk/mqdefault.jpg",
@@ -651,7 +681,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Taiwan Night Market Experience w/ Jensen Huang | Lex Fridman",
+      "summary": "Taiwan: Street Food with the CEO of a $5 Trillion Company | Jensen Huang and Lex Fridman",
       "topics": [
         "General LLM"
       ]
@@ -865,21 +895,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Claude Fable Blocked - 11 Quiet Details on What’s Next",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "haK1KoQWm18",
-      "title": "Claude Fable 5 - Full 319 page Breakdown",
-      "channel": "AI Explained",
-      "url": "https://www.youtube.com/watch?v=haK1KoQWm18",
-      "thumbnail": "https://i.ytimg.com/vi/haK1KoQWm18/mqdefault.jpg",
-      "published": "2026-06-10",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Claude Fable 5 - Full 319 page Breakdown",
       "topics": [
         "General LLM"
       ]
