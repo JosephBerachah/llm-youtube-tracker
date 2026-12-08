@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-07 17:58 UTC",
+  "last_updated": "2026-12-08 17:31 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "9cAkSBXcPUk",
+      "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
+      "thumbnail": "https://i.ytimg.com/vi/9cAkSBXcPUk/mqdefault.jpg",
+      "published": "2026-12-08",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "This Free AI Just Made AI Subscriptions Look Ridiculous",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "S402tNrNeg4",
       "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
@@ -13,6 +28,21 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "phJuX__-a5Q",
+      "title": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+      "thumbnail": "https://i.ytimg.com/vi/phJuX__-a5Q/mqdefault.jpg",
+      "published": "2026-12-07",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "If No Mathematician Reads the AI's Proof, Does It Still Count? (Jeremy Avigad)",
       "topics": [
         "General LLM"
       ]
@@ -214,7 +244,7 @@
     },
     {
       "video_id": "69lmLakvDdE",
-      "title": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "title": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "thumbnail": "https://i.ytimg.com/vi/69lmLakvDdE/mqdefault.jpg",
@@ -222,7 +252,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Threat of Superintelligent AI - Daniel Kokotajlo | Lex Fridman Podcast #506",
+      "summary": "Threat of Superintelligent AI & the Future of Humanity - Daniel Kokotajlo | Lex Fridman Podcast #506",
       "topics": [
         "General LLM"
       ]
@@ -403,21 +433,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "INeNb0wwErg",
-      "title": "Chimps Quit When Paid (Michael Tomasello)",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=INeNb0wwErg",
-      "thumbnail": "https://i.ytimg.com/vi/INeNb0wwErg/mqdefault.jpg",
-      "published": "2026-11-21",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Chimps Quit When Paid (Michael Tomasello)",
       "topics": [
         "General LLM"
       ]
@@ -657,23 +672,8 @@
       ]
     },
     {
-      "video_id": "LWxX6vvHfrc",
-      "title": "Gemini 4 Argon Is Not What I Expected",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=LWxX6vvHfrc",
-      "thumbnail": "https://i.ytimg.com/vi/LWxX6vvHfrc/mqdefault.jpg",
-      "published": "2026-10-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Gemini 4 Argon Is Not What I Expected",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "FGCP2F_7rQk",
-      "title": "Taiwan: Street Food with the CEO of a $5 Trillion Company | Jensen Huang and Lex Fridman",
+      "title": "Taiwan: Epic Night Market Experience w/ Jensen Huang | Lex Fridman",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "thumbnail": "https://i.ytimg.com/vi/FGCP2F_7rQk/mqdefault.jpg",
@@ -681,7 +681,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Taiwan: Street Food with the CEO of a $5 Trillion Company | Jensen Huang and Lex Fridman",
+      "summary": "Taiwan: Epic Night Market Experience w/ Jensen Huang | Lex Fridman",
       "topics": [
         "General LLM"
       ]
