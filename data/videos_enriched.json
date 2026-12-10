@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-09 19:45 UTC",
+  "last_updated": "2026-12-10 21:42 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "BsfkD3cw1fU",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "thumbnail": "https://i.ytimg.com/vi/BsfkD3cw1fU/mqdefault.jpg",
+      "published": "2026-12-10",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "bWaBdFvc794",
       "title": "Why AI Traces Trigger False Trust — Subbarao Kambhampati #shorts",
@@ -348,21 +363,6 @@
       ]
     },
     {
-      "video_id": "cgveN7Hc8bE",
-      "title": "Why Naive PhD Students Beat Entrenched Experts in AI #Shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=cgveN7Hc8bE",
-      "thumbnail": "https://i.ytimg.com/vi/cgveN7Hc8bE/mqdefault.jpg",
-      "published": "2026-11-26",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why Naive PhD Students Beat Entrenched Experts in AI #Shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "3A5UzMQY1OU",
       "title": "Train Task-Specific Models with CoreWeave Model Distillation",
       "channel": "Weights & Biases",
@@ -448,21 +448,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Anthropic IPOs, GPT 6.2 Astra Arrives, But There’s a Bigger Story",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "112Bv0O1n3k",
-      "title": "CoreWeave Forge | Your AI Loop, Connected",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=112Bv0O1n3k",
-      "thumbnail": "https://i.ytimg.com/vi/112Bv0O1n3k/mqdefault.jpg",
-      "published": "2026-11-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "CoreWeave Forge | Your AI Loop, Connected",
       "topics": [
         "General LLM"
       ]
@@ -627,21 +612,6 @@
       ]
     },
     {
-      "video_id": "pryCaGv8wuo",
-      "title": "DeepSeek's New AI Is An Absolute Monster",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=pryCaGv8wuo",
-      "thumbnail": "https://i.ytimg.com/vi/pryCaGv8wuo/mqdefault.jpg",
-      "published": "2026-10-28",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "DeepSeek's New AI Is An Absolute Monster",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "ZAzWPE9CItg",
       "title": "AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503",
       "channel": "Lex Fridman",
@@ -658,7 +628,7 @@
     },
     {
       "video_id": "FGCP2F_7rQk",
-      "title": "Taiwan Street Food Tour w/ Jensen Huang | Lex Fridman",
+      "title": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "thumbnail": "https://i.ytimg.com/vi/FGCP2F_7rQk/mqdefault.jpg",
@@ -666,7 +636,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Taiwan Street Food Tour w/ Jensen Huang | Lex Fridman",
+      "summary": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
       "topics": [
         "General LLM"
       ]
