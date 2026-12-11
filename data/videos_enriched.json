@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-10 21:42 UTC",
+  "last_updated": "2026-12-11 22:43 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "Vl-RJ7MMhx8",
+      "title": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=Vl-RJ7MMhx8",
+      "thumbnail": "https://i.ytimg.com/vi/Vl-RJ7MMhx8/mqdefault.jpg",
+      "published": "2026-12-10",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "DmudawvX-d8",
+      "title": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=DmudawvX-d8",
+      "thumbnail": "https://i.ytimg.com/vi/DmudawvX-d8/mqdefault.jpg",
+      "published": "2026-12-10",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "BsfkD3cw1fU",
       "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
@@ -118,51 +148,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Meta’s AI Ecosystem: How Partnerships Progress at the Bleeding Edge of AI",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "NImDGmfDSJQ",
-      "title": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=NImDGmfDSJQ",
-      "thumbnail": "https://i.ytimg.com/vi/NImDGmfDSJQ/mqdefault.jpg",
-      "published": "2026-12-05",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "You Better Hope Ken Stanley Is Right (Julian Gould, Sakana AI) #shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "_UAuT0lICmg",
-      "title": "Why Firing Linguists Made AI Smarter | Paul Lessard",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=_UAuT0lICmg",
-      "thumbnail": "https://i.ytimg.com/vi/_UAuT0lICmg/mqdefault.jpg",
-      "published": "2026-12-05",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why Firing Linguists Made AI Smarter | Paul Lessard",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "RDgVafTlQAk",
-      "title": "We're Paying AI Labs to Own Our Math | Paul Lessard",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=RDgVafTlQAk",
-      "thumbnail": "https://i.ytimg.com/vi/RDgVafTlQAk/mqdefault.jpg",
-      "published": "2026-12-05",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "We're Paying AI Labs to Own Our Math | Paul Lessard",
       "topics": [
         "General LLM"
       ]
@@ -333,36 +318,6 @@
       ]
     },
     {
-      "video_id": "vDDRbEOyEVc",
-      "title": "AI Engineering Is a Decade Ahead of the Maths #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=vDDRbEOyEVc",
-      "thumbnail": "https://i.ytimg.com/vi/vDDRbEOyEVc/mqdefault.jpg",
-      "published": "2026-11-26",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "AI Engineering Is a Decade Ahead of the Maths #shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "nD1X9iYsHT4",
-      "title": "Why Rewarding AI for Creativity Causes Mode Collapse #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=nD1X9iYsHT4",
-      "thumbnail": "https://i.ytimg.com/vi/nD1X9iYsHT4/mqdefault.jpg",
-      "published": "2026-11-26",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why Rewarding AI for Creativity Causes Mode Collapse #shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "3A5UzMQY1OU",
       "title": "Train Task-Specific Models with CoreWeave Model Distillation",
       "channel": "Weights & Biases",
@@ -420,21 +375,6 @@
       "summary": "We've been asking: “What if AI solved the Riemann Hypothesis?”",
       "topics": [
         "General LLM"
-      ]
-    },
-    {
-      "video_id": "2QcPx7rZ4ug",
-      "title": "I Tracked Every Mistake My AI Race Engineer Made (Agent Lens) | Part 2",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=2QcPx7rZ4ug",
-      "thumbnail": "https://i.ytimg.com/vi/2QcPx7rZ4ug/mqdefault.jpg",
-      "published": "2026-11-20",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "I Tracked Every Mistake My AI Race Engineer Made (Agent Lens) | Part 2",
-      "topics": [
-        "Agents"
       ]
     },
     {
