@@ -1,7 +1,97 @@
 {
-  "last_updated": "2026-12-11 22:43 UTC",
+  "last_updated": "2026-12-12 21:20 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "32s6sjLmk80",
+      "title": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=32s6sjLmk80",
+      "thumbnail": "https://i.ytimg.com/vi/32s6sjLmk80/mqdefault.jpg",
+      "published": "2026-12-12",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "zLxpys9Dw1I",
+      "title": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=zLxpys9Dw1I",
+      "thumbnail": "https://i.ytimg.com/vi/zLxpys9Dw1I/mqdefault.jpg",
+      "published": "2026-12-12",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "NmhOtqnD6N8",
+      "title": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=NmhOtqnD6N8",
+      "thumbnail": "https://i.ytimg.com/vi/NmhOtqnD6N8/mqdefault.jpg",
+      "published": "2026-12-12",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "h4Nv7EFk73U",
+      "title": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=h4Nv7EFk73U",
+      "thumbnail": "https://i.ytimg.com/vi/h4Nv7EFk73U/mqdefault.jpg",
+      "published": "2026-12-12",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "lrnIfB9TXn0",
+      "title": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=lrnIfB9TXn0",
+      "thumbnail": "https://i.ytimg.com/vi/lrnIfB9TXn0/mqdefault.jpg",
+      "published": "2026-12-12",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "ELBzljUWHxg",
+      "title": "Agents Put CPUs Back to Work",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=ELBzljUWHxg",
+      "thumbnail": "https://i.ytimg.com/vi/ELBzljUWHxg/mqdefault.jpg",
+      "published": "2026-12-12",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Agents Put CPUs Back to Work",
+      "topics": [
+        "Agents"
+      ]
+    },
     {
       "video_id": "Vl-RJ7MMhx8",
       "title": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
@@ -63,21 +153,6 @@
       ]
     },
     {
-      "video_id": "kHl9EFwa5AY",
-      "title": "AI Thinking Is Magic Incantations — Subbarao Kambhampati #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=kHl9EFwa5AY",
-      "thumbnail": "https://i.ytimg.com/vi/kHl9EFwa5AY/mqdefault.jpg",
-      "published": "2026-12-09",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "AI Thinking Is Magic Incantations — Subbarao Kambhampati #shorts",
-      "topics": [
-        "Reasoning"
-      ]
-    },
-    {
       "video_id": "9cAkSBXcPUk",
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
       "channel": "Two Minute Papers",
@@ -103,36 +178,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "k22vOVX8fBE",
-      "title": "Turing Saw Both Roads to AI — Math Is Ground Zero | Jeremy Avigad #Shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=k22vOVX8fBE",
-      "thumbnail": "https://i.ytimg.com/vi/k22vOVX8fBE/mqdefault.jpg",
-      "published": "2026-12-07",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Turing Saw Both Roads to AI — Math Is Ground Zero | Jeremy Avigad #Shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "wn4Sy7CUe7s",
-      "title": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=wn4Sy7CUe7s",
-      "thumbnail": "https://i.ytimg.com/vi/wn4Sy7CUe7s/mqdefault.jpg",
-      "published": "2026-12-07",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
       "topics": [
         "General LLM"
       ]
