@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-12 21:20 UTC",
+  "last_updated": "2026-12-13 20:40 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "jjFPwswzZGg",
+      "title": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=jjFPwswzZGg",
+      "thumbnail": "https://i.ytimg.com/vi/jjFPwswzZGg/mqdefault.jpg",
+      "published": "2026-12-13",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "LajLG7ztZe8",
+      "title": "Agents Now Make a Million File Systems a Day",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=LajLG7ztZe8",
+      "thumbnail": "https://i.ytimg.com/vi/LajLG7ztZe8/mqdefault.jpg",
+      "published": "2026-12-13",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Agents Now Make a Million File Systems a Day",
+      "topics": [
+        "Agents"
+      ]
+    },
     {
       "video_id": "32s6sjLmk80",
       "title": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
@@ -133,21 +163,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "NVIDIA's AI Just Made Game Physics Insanely Fast",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "bWaBdFvc794",
-      "title": "Why AI Traces Trigger False Trust — Subbarao Kambhampati #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=bWaBdFvc794",
-      "thumbnail": "https://i.ytimg.com/vi/bWaBdFvc794/mqdefault.jpg",
-      "published": "2026-12-09",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why AI Traces Trigger False Trust — Subbarao Kambhampati #shorts",
       "topics": [
         "General LLM"
       ]
