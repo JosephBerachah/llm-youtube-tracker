@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-13 20:40 UTC",
+  "last_updated": "2026-12-14 23:59 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "pcAHBLaR3jY",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
+      "thumbnail": "https://i.ytimg.com/vi/pcAHBLaR3jY/mqdefault.jpg",
+      "published": "2026-12-14",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "jjFPwswzZGg",
       "title": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
@@ -589,26 +604,6 @@
       "summary": "‘We may release models we can’t control’: Amodei, Altman … and Gemini Carbon",
       "topics": [
         "General LLM"
-      ]
-    },
-    {
-      "video_id": "CWdTBLsbaQs",
-      "title": "OpenAI Claims It Just Did The Impossible",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=CWdTBLsbaQs",
-      "thumbnail": "https://i.ytimg.com/vi/CWdTBLsbaQs/mqdefault.jpg",
-      "published": "2026-10-30",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "yt-dlp",
-      "summary": "I did not think this would happen in my lifetime. Let me try to explain. For many decades now, computer scientists have been thinking up devilishly difficult problems and found that trying to solve so",
-      "topics": [
-        "RAG",
-        "Agents",
-        "Fine-tuning",
-        "Multimodal",
-        "Inference",
-        "Reasoning"
       ]
     },
     {
