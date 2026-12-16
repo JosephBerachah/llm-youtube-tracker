@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-16 01:48 UTC",
+  "last_updated": "2026-12-16 16:33 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "WsdgTvE8N4A",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "thumbnail": "https://i.ytimg.com/vi/WsdgTvE8N4A/mqdefault.jpg",
+      "published": "2026-12-16",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "h2Wq-v9WfUs",
       "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
@@ -568,21 +583,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Russia-Ukraine War: Putin, Zelenskyy, Drones and the Future of Warfare | Lex Fridman Podcast #504",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "GJ6PMUm5oTA",
-      "title": "OpenAI's Astra Just Opened The Black Box Of AI",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=GJ6PMUm5oTA",
-      "thumbnail": "https://i.ytimg.com/vi/GJ6PMUm5oTA/mqdefault.jpg",
-      "published": "2026-11-07",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "OpenAI's Astra Just Opened The Black Box Of AI",
       "topics": [
         "General LLM"
       ]
