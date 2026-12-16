@@ -1,7 +1,67 @@
 {
-  "last_updated": "2026-12-14 23:59 UTC",
+  "last_updated": "2026-12-16 01:48 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "h2Wq-v9WfUs",
+      "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=h2Wq-v9WfUs",
+      "thumbnail": "https://i.ytimg.com/vi/h2Wq-v9WfUs/mqdefault.jpg",
+      "published": "2026-12-15",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "P7isYnF-_U0",
+      "title": "How Cline Scales Open-Choice Coding Agents with CoreWeave",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=P7isYnF-_U0",
+      "thumbnail": "https://i.ytimg.com/vi/P7isYnF-_U0/mqdefault.jpg",
+      "published": "2026-12-15",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "How Cline Scales Open-Choice Coding Agents with CoreWeave",
+      "topics": [
+        "Agents"
+      ]
+    },
+    {
+      "video_id": "G5lvmGlSbnc",
+      "title": "CoreWeave Inference: Your path to production",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=G5lvmGlSbnc",
+      "thumbnail": "https://i.ytimg.com/vi/G5lvmGlSbnc/mqdefault.jpg",
+      "published": "2026-12-15",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "CoreWeave Inference: Your path to production",
+      "topics": [
+        "Inference"
+      ]
+    },
+    {
+      "video_id": "OvlxQGTuwow",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
+      "thumbnail": "https://i.ytimg.com/vi/OvlxQGTuwow/mqdefault.jpg",
+      "published": "2026-12-15",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "pcAHBLaR3jY",
       "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
@@ -148,21 +208,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "DmudawvX-d8",
-      "title": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=DmudawvX-d8",
-      "thumbnail": "https://i.ytimg.com/vi/DmudawvX-d8/mqdefault.jpg",
-      "published": "2026-12-10",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "The Cup of Coffee That Entropy Can't Explain - Andrew Gordon Wilson",
       "topics": [
         "General LLM"
       ]
@@ -363,21 +408,6 @@
       ]
     },
     {
-      "video_id": "wo-LabliZ7w",
-      "title": "How Inference Gets Fast Out of the Box",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=wo-LabliZ7w",
-      "thumbnail": "https://i.ytimg.com/vi/wo-LabliZ7w/mqdefault.jpg",
-      "published": "2026-12-01",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "How Inference Gets Fast Out of the Box",
-      "topics": [
-        "Inference"
-      ]
-    },
-    {
       "video_id": "u6UYsl-KEoc",
       "title": "DeepMind’s New AI Just Changed The AI Race",
       "channel": "Two Minute Papers",
@@ -388,21 +418,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "DeepMind’s New AI Just Changed The AI Race",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "3A5UzMQY1OU",
-      "title": "Train Task-Specific Models with CoreWeave Model Distillation",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=3A5UzMQY1OU",
-      "thumbnail": "https://i.ytimg.com/vi/3A5UzMQY1OU/mqdefault.jpg",
-      "published": "2026-11-25",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Train Task-Specific Models with CoreWeave Model Distillation",
       "topics": [
         "General LLM"
       ]
@@ -570,25 +585,6 @@
       "summary": "OpenAI's Astra Just Opened The Black Box Of AI",
       "topics": [
         "General LLM"
-      ]
-    },
-    {
-      "video_id": "XgC1QTs6A2U",
-      "title": "The Future of AI Is Absolutely Incredible (Spencer Huang)",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=XgC1QTs6A2U",
-      "thumbnail": "https://i.ytimg.com/vi/XgC1QTs6A2U/mqdefault.jpg",
-      "published": "2026-11-06",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "yt-dlp",
-      "summary": "When I was at the NVIDIA headquarters, I heard about a robot that was going around handing out popcorn to people. I haven't seen it, but is that true? >> Yeah. >> Yeah. >> Too much pressure on the kne",
-      "topics": [
-        "RAG",
-        "Agents",
-        "Fine-tuning",
-        "Multimodal",
-        "Reasoning"
       ]
     },
     {
