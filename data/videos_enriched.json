@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16 16:33 UTC",
+  "last_updated": "2026-12-17 12:08 UTC",
   "model": "gpt-4o-mini",
   "videos": [
     {
@@ -403,21 +403,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Threat of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "_u8VsoGyn_U",
-      "title": "CoreWeave Forge Gives Every Team One AI loop",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=_u8VsoGyn_U",
-      "thumbnail": "https://i.ytimg.com/vi/_u8VsoGyn_U/mqdefault.jpg",
-      "published": "2026-12-01",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "CoreWeave Forge Gives Every Team One AI loop",
       "topics": [
         "General LLM"
       ]
