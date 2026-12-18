@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-17 12:08 UTC",
+  "last_updated": "2026-12-18 11:50 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "sTHjE9iweYc",
+      "title": "Why AI Can Be a True Equalizer",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=sTHjE9iweYc",
+      "thumbnail": "https://i.ytimg.com/vi/sTHjE9iweYc/mqdefault.jpg",
+      "published": "2026-12-17",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why AI Can Be a True Equalizer",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "WsdgTvE8N4A",
       "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
@@ -358,21 +373,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Why Every Model Is Trained Twice",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "aCxakOUS7vw",
-      "title": "Grading AI Is Harder Than It Looks",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=aCxakOUS7vw",
-      "thumbnail": "https://i.ytimg.com/vi/aCxakOUS7vw/mqdefault.jpg",
-      "published": "2026-12-02",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Grading AI Is Harder Than It Looks",
       "topics": [
         "General LLM"
       ]
@@ -811,21 +811,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Fable 5 vs GPT 5.6 Sol: The Early Results",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "Qj71N0tBzRo",
-      "title": "Claude Fable Blocked - 11 Quiet Details on What’s Next",
-      "channel": "AI Explained",
-      "url": "https://www.youtube.com/watch?v=Qj71N0tBzRo",
-      "thumbnail": "https://i.ytimg.com/vi/Qj71N0tBzRo/mqdefault.jpg",
-      "published": "2026-06-14",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Claude Fable Blocked - 11 Quiet Details on What’s Next",
       "topics": [
         "General LLM"
       ]
