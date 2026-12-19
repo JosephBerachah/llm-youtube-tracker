@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-18 11:50 UTC",
+  "last_updated": "2026-12-19 11:17 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "6iUXhlpcHuc",
+      "title": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=6iUXhlpcHuc",
+      "thumbnail": "https://i.ytimg.com/vi/6iUXhlpcHuc/mqdefault.jpg",
+      "published": "2026-12-19",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "vMZJuiriKIc",
+      "title": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=vMZJuiriKIc",
+      "thumbnail": "https://i.ytimg.com/vi/vMZJuiriKIc/mqdefault.jpg",
+      "published": "2026-12-19",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
+      "topics": [
+        "Agents"
+      ]
+    },
+    {
+      "video_id": "xXnf5WLL0Ws",
+      "title": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=xXnf5WLL0Ws",
+      "thumbnail": "https://i.ytimg.com/vi/xXnf5WLL0Ws/mqdefault.jpg",
+      "published": "2026-12-19",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "sTHjE9iweYc",
       "title": "Why AI Can Be a True Equalizer",
@@ -228,21 +273,6 @@
       ]
     },
     {
-      "video_id": "Vl-RJ7MMhx8",
-      "title": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=Vl-RJ7MMhx8",
-      "thumbnail": "https://i.ytimg.com/vi/Vl-RJ7MMhx8/mqdefault.jpg",
-      "published": "2026-12-10",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why Less Compute Can Make AI Generalize Better - Andrew Gordon Wilson",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "BsfkD3cw1fU",
       "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
       "channel": "Two Minute Papers",
@@ -343,36 +373,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Claude’s New Discovery Is Not What You Think",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "DnT7onptD2Y",
-      "title": "Riding with Wayve’s AI Driver through London | Wayve x CoreWeave",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=DnT7onptD2Y",
-      "thumbnail": "https://i.ytimg.com/vi/DnT7onptD2Y/mqdefault.jpg",
-      "published": "2026-12-02",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Riding with Wayve’s AI Driver through London | Wayve x CoreWeave",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "5JVbX78Ee0U",
-      "title": "Why Every Model Is Trained Twice",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=5JVbX78Ee0U",
-      "thumbnail": "https://i.ytimg.com/vi/5JVbX78Ee0U/mqdefault.jpg",
-      "published": "2026-12-02",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why Every Model Is Trained Twice",
       "topics": [
         "General LLM"
       ]
