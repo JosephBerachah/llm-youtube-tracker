@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 11:17 UTC",
+  "last_updated": "2026-12-20 11:47 UTC",
   "model": "gpt-4o-mini",
   "videos": [
     {
@@ -43,6 +43,21 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "3vnD6E__i4Q",
+      "title": "There's No Magic in AI Security",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=3vnD6E__i4Q",
+      "thumbnail": "https://i.ytimg.com/vi/3vnD6E__i4Q/mqdefault.jpg",
+      "published": "2026-12-19",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "There's No Magic in AI Security",
       "topics": [
         "General LLM"
       ]
@@ -343,21 +358,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "CoreWeave CEO Mike Intrator on AI Demand (Semafor 2026)",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "r6OfQD3zOm8",
-      "title": "Running AI is the Easy Part",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=r6OfQD3zOm8",
-      "thumbnail": "https://i.ytimg.com/vi/r6OfQD3zOm8/mqdefault.jpg",
-      "published": "2026-12-03",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Running AI is the Easy Part",
       "topics": [
         "General LLM"
       ]
