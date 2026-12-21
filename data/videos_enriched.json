@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-20 11:47 UTC",
+  "last_updated": "2026-12-21 13:53 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "Ghu6Od2nCuA",
+      "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
+      "channel": "Lex Fridman",
+      "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
+      "published": "2026-12-20",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "6iUXhlpcHuc",
       "title": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
@@ -343,21 +358,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Meta’s AI Ecosystem: How Partnerships Progress at the Bleeding Edge of AI",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "y2EvvJmCUcg",
-      "title": "CoreWeave CEO Mike Intrator on AI Demand (Semafor 2026)",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=y2EvvJmCUcg",
-      "thumbnail": "https://i.ytimg.com/vi/y2EvvJmCUcg/mqdefault.jpg",
-      "published": "2026-12-03",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "CoreWeave CEO Mike Intrator on AI Demand (Semafor 2026)",
       "topics": [
         "General LLM"
       ]
