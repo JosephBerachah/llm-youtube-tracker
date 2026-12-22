@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-21 13:53 UTC",
+  "last_updated": "2026-12-22 13:16 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "2IjJ5gmhqQI",
+      "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=2IjJ5gmhqQI",
+      "thumbnail": "https://i.ytimg.com/vi/2IjJ5gmhqQI/mqdefault.jpg",
+      "published": "2026-12-22",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why the brain would need a mirror circuit — Jeffrey Seely",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "7cUkSc1aRqw",
+      "title": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=7cUkSc1aRqw",
+      "thumbnail": "https://i.ytimg.com/vi/7cUkSc1aRqw/mqdefault.jpg",
+      "published": "2026-12-21",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
+      "topics": [
+        "Reasoning"
+      ]
+    },
+    {
+      "video_id": "AlKfAZiilvo",
+      "title": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=AlKfAZiilvo",
+      "thumbnail": "https://i.ytimg.com/vi/AlKfAZiilvo/mqdefault.jpg",
+      "published": "2026-12-21",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "Ghu6Od2nCuA",
       "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
@@ -90,6 +135,21 @@
       "summary": "Why AI Can Be a True Equalizer",
       "topics": [
         "General LLM"
+      ]
+    },
+    {
+      "video_id": "0a3P4JkLPHo",
+      "title": "Why Cline Chose CoreWeave Serverless Inference",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=0a3P4JkLPHo",
+      "thumbnail": "https://i.ytimg.com/vi/0a3P4JkLPHo/mqdefault.jpg",
+      "published": "2026-12-17",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why Cline Chose CoreWeave Serverless Inference",
+      "topics": [
+        "Inference"
       ]
     },
     {
@@ -213,81 +273,6 @@
       ]
     },
     {
-      "video_id": "32s6sjLmk80",
-      "title": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=32s6sjLmk80",
-      "thumbnail": "https://i.ytimg.com/vi/32s6sjLmk80/mqdefault.jpg",
-      "published": "2026-12-12",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "AI Is Coming for Mathematics, and Today Is the Worst It Will Ever Be (Kevin Buzzard)",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "zLxpys9Dw1I",
-      "title": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=zLxpys9Dw1I",
-      "thumbnail": "https://i.ytimg.com/vi/zLxpys9Dw1I/mqdefault.jpg",
-      "published": "2026-12-12",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "The Silver Lining of AI Slop - Andrew Gordon Wilson",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "NmhOtqnD6N8",
-      "title": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=NmhOtqnD6N8",
-      "thumbnail": "https://i.ytimg.com/vi/NmhOtqnD6N8/mqdefault.jpg",
-      "published": "2026-12-12",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "A Maths PhD Is Socially Acceptable Mensa (Julian Gould, Sakana AI) #shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "h4Nv7EFk73U",
-      "title": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=h4Nv7EFk73U",
-      "thumbnail": "https://i.ytimg.com/vi/h4Nv7EFk73U/mqdefault.jpg",
-      "published": "2026-12-12",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "I Built an AI Detector with gzip (Julian Gould, Sakana AI) #shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "lrnIfB9TXn0",
-      "title": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=lrnIfB9TXn0",
-      "thumbnail": "https://i.ytimg.com/vi/lrnIfB9TXn0/mqdefault.jpg",
-      "published": "2026-12-12",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "How Confident Are You That We Aren't Spaghetti Too? (Julian Gould, Sakana AI) #shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "ELBzljUWHxg",
       "title": "Agents Put CPUs Back to Work",
       "channel": "Weights & Biases",
@@ -343,21 +328,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "X5QR8Njnd04",
-      "title": "Meta’s AI Ecosystem: How Partnerships Progress at the Bleeding Edge of AI",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=X5QR8Njnd04",
-      "thumbnail": "https://i.ytimg.com/vi/X5QR8Njnd04/mqdefault.jpg",
-      "published": "2026-12-07",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Meta’s AI Ecosystem: How Partnerships Progress at the Bleeding Edge of AI",
       "topics": [
         "General LLM"
       ]
