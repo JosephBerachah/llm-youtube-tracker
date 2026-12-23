@@ -1,7 +1,22 @@
 {
-  "last_updated": "2026-12-22 13:16 UTC",
+  "last_updated": "2026-12-23 12:56 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "channel": "Yannic Kilcher",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "thumbnail": "https://i.ytimg.com/vi/VkgAyJrsYdA/mqdefault.jpg",
+      "published": "2026-12-22",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "topics": [
+        "Architecture"
+      ]
+    },
     {
       "video_id": "2IjJ5gmhqQI",
       "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
@@ -13,6 +28,51 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Why the brain would need a mirror circuit — Jeffrey Seely",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "uz2WtnrDw6o",
+      "title": "Serve Open Models with Serverless Inference in CoreWeave Forge",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=uz2WtnrDw6o",
+      "thumbnail": "https://i.ytimg.com/vi/uz2WtnrDw6o/mqdefault.jpg",
+      "published": "2026-12-22",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Serve Open Models with Serverless Inference in CoreWeave Forge",
+      "topics": [
+        "Inference"
+      ]
+    },
+    {
+      "video_id": "45DF44dC5ew",
+      "title": "AI and the Human Driver in Formula 1",
+      "channel": "Weights & Biases",
+      "url": "https://www.youtube.com/watch?v=45DF44dC5ew",
+      "thumbnail": "https://i.ytimg.com/vi/45DF44dC5ew/mqdefault.jpg",
+      "published": "2026-12-22",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "AI and the Human Driver in Formula 1",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "DUvM458rSL4",
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/mqdefault.jpg",
+      "published": "2026-12-22",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
       "topics": [
         "General LLM"
       ]
@@ -49,7 +109,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
@@ -57,9 +117,9 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
+      "summary": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "topics": [
-        "General LLM"
+        "Agents"
       ]
     },
     {
@@ -268,21 +328,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Agents Now Make a Million File Systems a Day",
-      "topics": [
-        "Agents"
-      ]
-    },
-    {
-      "video_id": "ELBzljUWHxg",
-      "title": "Agents Put CPUs Back to Work",
-      "channel": "Weights & Biases",
-      "url": "https://www.youtube.com/watch?v=ELBzljUWHxg",
-      "thumbnail": "https://i.ytimg.com/vi/ELBzljUWHxg/mqdefault.jpg",
-      "published": "2026-12-12",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Agents Put CPUs Back to Work",
       "topics": [
         "Agents"
       ]
