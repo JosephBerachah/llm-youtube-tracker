@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 12:56 UTC",
+  "last_updated": "2026-12-24 13:01 UTC",
   "model": "gpt-4o-mini",
   "videos": [
     {
@@ -64,7 +64,7 @@
     },
     {
       "video_id": "DUvM458rSL4",
-      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "channel": "Two Minute Papers",
       "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
       "thumbnail": "https://i.ytimg.com/vi/DUvM458rSL4/mqdefault.jpg",
@@ -72,7 +72,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "summary": "OpenAI Just Dropped A Million Dollar Math Bombshell",
       "topics": [
         "General LLM"
       ]
@@ -109,7 +109,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
@@ -117,7 +117,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "summary": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "topics": [
         "Agents"
       ]
