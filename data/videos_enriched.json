@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-24 13:01 UTC",
+  "last_updated": "2026-12-25 12:54 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "gNyceR67wOg",
+      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
+      "thumbnail": "https://i.ytimg.com/vi/gNyceR67wOg/mqdefault.jpg",
+      "published": "2026-12-24",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "0m_ksWy_J9c",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
+      "thumbnail": "https://i.ytimg.com/vi/0m_ksWy_J9c/mqdefault.jpg",
+      "published": "2026-12-24",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "sv32lXG0BRQ",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
+      "thumbnail": "https://i.ytimg.com/vi/sv32lXG0BRQ/mqdefault.jpg",
+      "published": "2026-12-24",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "VkgAyJrsYdA",
       "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
@@ -109,7 +154,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "title": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
@@ -117,9 +162,9 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "summary": "Future of Programming, AI, Anthropic, Claude & Claude Code | Lex Fridman Podcast #507",
       "topics": [
-        "Agents"
+        "General LLM"
       ]
     },
     {
@@ -523,36 +568,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "OpenAI's New Breakthrough Is... Utter Chaos",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "x7iwI6WfWS0",
-      "title": "AI Can Do Everything…Except This",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=x7iwI6WfWS0",
-      "thumbnail": "https://i.ytimg.com/vi/x7iwI6WfWS0/mqdefault.jpg",
-      "published": "2026-11-14",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "AI Can Do Everything…Except This",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "gPNiuyYirfw",
-      "title": "DeepMind’s AI Just Did The Impossible",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=gPNiuyYirfw",
-      "thumbnail": "https://i.ytimg.com/vi/gPNiuyYirfw/mqdefault.jpg",
-      "published": "2026-11-12",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "DeepMind’s AI Just Did The Impossible",
       "topics": [
         "General LLM"
       ]
