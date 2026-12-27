@@ -1,10 +1,40 @@
 {
-  "last_updated": "2026-12-26 12:11 UTC",
+  "last_updated": "2026-12-27 12:25 UTC",
   "model": "gpt-4o-mini",
   "videos": [
     {
+      "video_id": "p-Sp1aQmIc0",
+      "title": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=p-Sp1aQmIc0",
+      "thumbnail": "https://i.ytimg.com/vi/p-Sp1aQmIc0/mqdefault.jpg",
+      "published": "2026-12-27",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "ZrL1WwA864I",
+      "title": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=ZrL1WwA864I",
+      "thumbnail": "https://i.ytimg.com/vi/ZrL1WwA864I/mqdefault.jpg",
+      "published": "2026-12-27",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
       "video_id": "i7cGwjQCk64",
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "title": "This is what AI should be doing",
       "channel": "Two Minute Papers",
       "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
       "thumbnail": "https://i.ytimg.com/vi/i7cGwjQCk64/mqdefault.jpg",
@@ -12,7 +42,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "summary": "This is what AI should be doing",
       "topics": [
         "General LLM"
       ]
@@ -184,7 +214,7 @@
     },
     {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
@@ -192,7 +222,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "summary": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
       "topics": [
         "Agents"
       ]
@@ -208,36 +238,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "vMZJuiriKIc",
-      "title": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=vMZJuiriKIc",
-      "thumbnail": "https://i.ytimg.com/vi/vMZJuiriKIc/mqdefault.jpg",
-      "published": "2026-12-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why 100 Parallel AI Agents Cause \"Brain Freeze\" | Stefania Druga",
-      "topics": [
-        "Agents"
-      ]
-    },
-    {
-      "video_id": "xXnf5WLL0Ws",
-      "title": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=xXnf5WLL0Ws",
-      "thumbnail": "https://i.ytimg.com/vi/xXnf5WLL0Ws/mqdefault.jpg",
-      "published": "2026-12-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "We Gave Picbreeder to AI — Everything Became a Mushroom (Sebastian Risi, Sakana AI) #shorts",
       "topics": [
         "General LLM"
       ]
@@ -303,21 +303,6 @@
       ]
     },
     {
-      "video_id": "h2Wq-v9WfUs",
-      "title": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=h2Wq-v9WfUs",
-      "thumbnail": "https://i.ytimg.com/vi/h2Wq-v9WfUs/mqdefault.jpg",
-      "published": "2026-12-15",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "A Tiny Neural Network That Grows a Big One — Sebastian Risi (Sakana AI) #shorts",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "P7isYnF-_U0",
       "title": "How Cline Scales Open-Choice Coding Agents with CoreWeave",
       "channel": "Weights & Biases",
@@ -373,21 +358,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "jjFPwswzZGg",
-      "title": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=jjFPwswzZGg",
-      "thumbnail": "https://i.ytimg.com/vi/jjFPwswzZGg/mqdefault.jpg",
-      "published": "2026-12-13",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why Do a PhD in the Age of AI? | Phillip Isola (MIT) #shorts",
       "topics": [
         "General LLM"
       ]
