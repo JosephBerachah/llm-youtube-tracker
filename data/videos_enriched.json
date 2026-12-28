@@ -1,7 +1,52 @@
 {
-  "last_updated": "2026-12-27 12:25 UTC",
+  "last_updated": "2026-12-28 15:11 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "c_40MUJu67Q",
+      "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=c_40MUJu67Q",
+      "thumbnail": "https://i.ytimg.com/vi/c_40MUJu67Q/mqdefault.jpg",
+      "published": "2026-12-28",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "0WsA0ODti3U",
+      "title": "What AI Doom Actually Means — Connor Leahy",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=0WsA0ODti3U",
+      "thumbnail": "https://i.ytimg.com/vi/0WsA0ODti3U/mqdefault.jpg",
+      "published": "2026-12-28",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "What AI Doom Actually Means — Connor Leahy",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "d8Et7J76Llw",
+      "title": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=d8Et7J76Llw",
+      "thumbnail": "https://i.ytimg.com/vi/d8Et7J76Llw/mqdefault.jpg",
+      "published": "2026-12-28",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
+      "topics": [
+        "Multimodal"
+      ]
+    },
     {
       "video_id": "p-Sp1aQmIc0",
       "title": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
@@ -183,38 +228,8 @@
       ]
     },
     {
-      "video_id": "7cUkSc1aRqw",
-      "title": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=7cUkSc1aRqw",
-      "thumbnail": "https://i.ytimg.com/vi/7cUkSc1aRqw/mqdefault.jpg",
-      "published": "2026-12-21",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Right Answer, Wrong Reason: How AI Cheats on Visual Reasoning — Claas Beger",
-      "topics": [
-        "Reasoning"
-      ]
-    },
-    {
-      "video_id": "AlKfAZiilvo",
-      "title": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=AlKfAZiilvo",
-      "thumbnail": "https://i.ytimg.com/vi/AlKfAZiilvo/mqdefault.jpg",
-      "published": "2026-12-21",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "The Fake Village Hiding Inside AI — Claas Beger on Potemkin Understanding",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "Ghu6Od2nCuA",
-      "title": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
       "thumbnail": "https://i.ytimg.com/vi/Ghu6Od2nCuA/mqdefault.jpg",
@@ -222,24 +237,9 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "Future of AI & Programming: Anthropic, Claude, Claude Code, and AI Agents | Lex Fridman Podcast #507",
+      "summary": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
       "topics": [
         "Agents"
-      ]
-    },
-    {
-      "video_id": "6iUXhlpcHuc",
-      "title": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=6iUXhlpcHuc",
-      "thumbnail": "https://i.ytimg.com/vi/6iUXhlpcHuc/mqdefault.jpg",
-      "published": "2026-12-19",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Slicing a Frozen Human Brain at −50°C — Yosef Grodzinsky",
-      "topics": [
-        "General LLM"
       ]
     },
     {
@@ -994,25 +994,6 @@
       "summary": "On the Biology of a Large Language Model (Part 1)",
       "topics": [
         "General LLM"
-      ]
-    },
-    {
-      "video_id": "bAWV_yrqx4w",
-      "title": "[GRPO Explained] DeepSeekMath: Pushing the Limits of Mathematical Reasoning in Open Language Models",
-      "channel": "Yannic Kilcher",
-      "url": "https://www.youtube.com/watch?v=bAWV_yrqx4w",
-      "thumbnail": "https://i.ytimg.com/vi/bAWV_yrqx4w/mqdefault.jpg",
-      "published": "2025-01-26",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "yt-dlp",
-      "summary": "Hello there. Today we're looking at DeepSeekMath, pushing the limits of mathematical reasoning in open language models. Now, this paper is a bit older. Um, it's from, as you can see over here, from th",
-      "topics": [
-        "Fine-tuning",
-        "Benchmarks",
-        "Multimodal",
-        "Architecture",
-        "Reasoning"
       ]
     },
     {
