@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-30 13:28 UTC",
+  "last_updated": "2026-12-31 13:44 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "9J_u7Z03zeo",
+      "title": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=9J_u7Z03zeo",
+      "thumbnail": "https://i.ytimg.com/vi/9J_u7Z03zeo/mqdefault.jpg",
+      "published": "2026-12-31",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
+      "topics": [
+        "General LLM"
+      ]
+    },
+    {
+      "video_id": "wcggb08BiX4",
+      "title": "What Is Claude AI Doing On Your Computer?",
+      "channel": "Two Minute Papers",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "thumbnail": "https://i.ytimg.com/vi/wcggb08BiX4/mqdefault.jpg",
+      "published": "2026-12-31",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "What Is Claude AI Doing On Your Computer?",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "c_40MUJu67Q",
       "title": "ChatGPT Is a Rock of Uranium Ore — Connor Leahy",
@@ -108,21 +138,6 @@
       ]
     },
     {
-      "video_id": "gNyceR67wOg",
-      "title": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=gNyceR67wOg",
-      "thumbnail": "https://i.ytimg.com/vi/gNyceR67wOg/mqdefault.jpg",
-      "published": "2026-12-24",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Chomsky's Mentee on Language and AI — Yosef Grodzinsky",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
       "video_id": "0m_ksWy_J9c",
       "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
       "channel": "Two Minute Papers",
@@ -165,21 +180,6 @@
       "summary": "Native Position Reindexing for Sparse Attention [Paper Review]",
       "topics": [
         "Architecture"
-      ]
-    },
-    {
-      "video_id": "2IjJ5gmhqQI",
-      "title": "Why the brain would need a mirror circuit — Jeffrey Seely",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=2IjJ5gmhqQI",
-      "thumbnail": "https://i.ytimg.com/vi/2IjJ5gmhqQI/mqdefault.jpg",
-      "published": "2026-12-22",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why the brain would need a mirror circuit — Jeffrey Seely",
-      "topics": [
-        "General LLM"
       ]
     },
     {
@@ -493,21 +493,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "1jPdehG3Hms",
-      "title": "Claude AI Solved The Secret Of Black Holes",
-      "channel": "Two Minute Papers",
-      "url": "https://www.youtube.com/watch?v=1jPdehG3Hms",
-      "thumbnail": "https://i.ytimg.com/vi/1jPdehG3Hms/mqdefault.jpg",
-      "published": "2026-11-23",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Claude AI Solved The Secret Of Black Holes",
       "topics": [
         "General LLM"
       ]
