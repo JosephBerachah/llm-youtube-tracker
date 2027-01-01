@@ -1,7 +1,37 @@
 {
-  "last_updated": "2026-12-31 13:44 UTC",
+  "last_updated": "2027-01-01 14:14 UTC",
   "model": "gpt-4o-mini",
   "videos": [
+    {
+      "video_id": "4WIcjTNSbVw",
+      "title": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+      "channel": "Machine Learning Street Talk",
+      "url": "https://www.youtube.com/watch?v=4WIcjTNSbVw",
+      "thumbnail": "https://i.ytimg.com/vi/4WIcjTNSbVw/mqdefault.jpg",
+      "published": "2027-01-01",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "Why Vision and Language Models Converge on One Reality — Phillip Isola",
+      "topics": [
+        "Multimodal"
+      ]
+    },
+    {
+      "video_id": "NljjYWP_4g0",
+      "title": "AI Breaking Encryption, Security, Zero-Days, Backdoors & Cryptography | Lex Fridman Podcast #508",
+      "channel": "Lex Fridman",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "thumbnail": "https://i.ytimg.com/vi/NljjYWP_4g0/mqdefault.jpg",
+      "published": "2026-12-31",
+      "views": "N/A",
+      "transcript": null,
+      "transcript_source": "none",
+      "summary": "AI Breaking Encryption, Security, Zero-Days, Backdoors & Cryptography | Lex Fridman Podcast #508",
+      "topics": [
+        "General LLM"
+      ]
+    },
     {
       "video_id": "9J_u7Z03zeo",
       "title": "Matching Pictures and Words Without a Single Pair — Phillip Isola",
@@ -19,7 +49,7 @@
     },
     {
       "video_id": "wcggb08BiX4",
-      "title": "What Is Claude AI Doing On Your Computer?",
+      "title": "What Anthropic Just Slipped Onto Your Computer",
       "channel": "Two Minute Papers",
       "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
       "thumbnail": "https://i.ytimg.com/vi/wcggb08BiX4/mqdefault.jpg",
@@ -27,7 +57,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "What Is Claude AI Doing On Your Computer?",
+      "summary": "What Anthropic Just Slipped Onto Your Computer",
       "topics": [
         "General LLM"
       ]
@@ -88,21 +118,6 @@
       "transcript": null,
       "transcript_source": "none",
       "summary": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
-      "topics": [
-        "General LLM"
-      ]
-    },
-    {
-      "video_id": "ZrL1WwA864I",
-      "title": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=ZrL1WwA864I",
-      "thumbnail": "https://i.ytimg.com/vi/ZrL1WwA864I/mqdefault.jpg",
-      "published": "2026-12-27",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Can a Trained Model Teach Us About Language? — Noam Chomsky & Keith Duggar",
       "topics": [
         "General LLM"
       ]
@@ -813,21 +828,6 @@
       "summary": "Vikings, Ragnar, Berserkers, Valhalla & the Warriors of the Viking Age | Lex Fridman Podcast #495",
       "topics": [
         "RAG"
-      ]
-    },
-    {
-      "video_id": "vif8NQcjVf0",
-      "title": "Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast #494",
-      "channel": "Lex Fridman",
-      "url": "https://www.youtube.com/watch?v=vif8NQcjVf0",
-      "thumbnail": "https://i.ytimg.com/vi/vif8NQcjVf0/mqdefault.jpg",
-      "published": "2026-03-23",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Jensen Huang: NVIDIA - The $4 Trillion Company & the AI Revolution | Lex Fridman Podcast #494",
-      "topics": [
-        "General LLM"
       ]
     },
     {
