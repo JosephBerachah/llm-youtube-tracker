@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 14:14 UTC",
+  "last_updated": "2027-01-02 12:51 UTC",
   "model": "gpt-4o-mini",
   "videos": [
     {
@@ -19,7 +19,7 @@
     },
     {
       "video_id": "NljjYWP_4g0",
-      "title": "AI Breaking Encryption, Security, Zero-Days, Backdoors & Cryptography | Lex Fridman Podcast #508",
+      "title": "AI Breaking Encryption, Cryptography, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
       "channel": "Lex Fridman",
       "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
       "thumbnail": "https://i.ytimg.com/vi/NljjYWP_4g0/mqdefault.jpg",
@@ -27,7 +27,7 @@
       "views": "N/A",
       "transcript": null,
       "transcript_source": "none",
-      "summary": "AI Breaking Encryption, Security, Zero-Days, Backdoors & Cryptography | Lex Fridman Podcast #508",
+      "summary": "AI Breaking Encryption, Cryptography, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508",
       "topics": [
         "General LLM"
       ]
@@ -105,21 +105,6 @@
       "summary": "Kids Picked the Objects AI Vision Still Tests On — Lucas Beyer",
       "topics": [
         "Multimodal"
-      ]
-    },
-    {
-      "video_id": "p-Sp1aQmIc0",
-      "title": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
-      "channel": "Machine Learning Street Talk",
-      "url": "https://www.youtube.com/watch?v=p-Sp1aQmIc0",
-      "thumbnail": "https://i.ytimg.com/vi/p-Sp1aQmIc0/mqdefault.jpg",
-      "published": "2026-12-27",
-      "views": "N/A",
-      "transcript": null,
-      "transcript_source": "none",
-      "summary": "Why AI Won't Kill Us With Robots — It'll Be Neglect | Connor Leahy",
-      "topics": [
-        "General LLM"
       ]
     },
     {
